@@ -1,8 +1,10 @@
 {
-  "titulo": "Chá de Casa Nova",
-  "mensagem": "Que alegria ter você com a gente! Escolha um presente da lista para nos ajudar a montar o novo lar.",
+  "titulo": "Nosso 1 aninho de casamento",
+  "nomes": "Felipe e Keity",
+  "foto": "fotos/casal.jpg",
+  "mensagem": "Que alegria ter você com a gente! Escolha um presente da lista para celebrar esse momento conosco.",
   "data": "",
-  "whatsapp": "5595991140337",
+  "whatsapp": "5595991532212",
   "itens": [
     {"nome": "Cesto de roupas Flow 38L (Ou)", "categoria": "Lavanderia", "descricao": "27 x 37 x 50 cm. Disponível na Havan.", "preco": "R$ 119,99", "link": "", "quantidade": 2, "comprados": 0, "imagem": "fotos/cesto-roupas.jpg"},
     {"nome": "Porta-pães de bambu", "categoria": "Cozinha", "descricao": "40,5 x 27 x 17,5 cm. Disponível na Havan.", "preco": "R$ 89,99", "link": "", "quantidade": 1, "comprados": 0, "imagem": "fotos/porta-paes.jpg"},

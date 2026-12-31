@@ -1,5 +1,5 @@
-# cha-de-casa-nova
-Chá de casa nova ftkt 
+# Nosso 1 aninho de casamento
+Felipe e Keity
 
 
 Site estático (GitHub Pages), sem banco de dados. Tudo é editado em `lista.json`.
