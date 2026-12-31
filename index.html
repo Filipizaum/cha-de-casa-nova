@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chá de Casa Nova</title>
+<style>
+  :root { --fundo:#faf6f0; --cartao:#fff; --texto:#33302b; --suave:#7a736a; --cor:#a4532f; --borda:#eadfd1; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fundo); color:var(--texto); font:16px/1.5 system-ui,sans-serif; }
+  header { text-align:center; padding:40px 16px 16px; }
+  h1 { font:700 2.1rem/1.2 Georgia,serif; color:var(--cor); margin:0 0 8px; }
+  header p { max-width:520px; margin:6px auto; color:var(--suave); }
+  main { max-width:900px; margin:0 auto; padding:0 16px 48px; }
+  h2 { font:700 1.3rem Georgia,serif; margin:28px 0 12px; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
+  .item { background:var(--cartao); border:1px solid var(--borda); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:6px; }
+  .item h3 { margin:0; font-size:1.05rem; }
+  .item p { margin:0; color:var(--suave); font-size:.92rem; }
+  .acoes { margin-top:auto; padding-top:8px; display:flex; flex-wrap:wrap; gap:8px; }
+  a.botao { text-decoration:none; border:1px solid var(--cor); color:var(--cor); border-radius:8px; padding:8px 12px; font-size:.9rem; }
+  a.botao.cheio { background:var(--cor); color:#fff; }
+  .esgotado { opacity:.55; }
+  .selo { font-weight:600; }
+  .aviso { text-align:center; font-size:.9rem; color:var(--suave); }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="titulo">Chá de Casa Nova</h1>
+  <p id="mensagem"></p>
+  <p id="data"></p>
+</header>
+<main id="lista"><p class="aviso">Carregando a lista…</p></main>
+<script>
+const el = (tag, texto, classe) => {
+  const e = document.createElement(tag);
+  if (texto) e.textContent = texto;
+  if (classe) e.className = classe;
+  return e;
+};
+const botao = (texto, href, classe) => {
+  const a = el('a', texto, 'botao ' + (classe || ''));
+  a.href = href; a.target = '_blank'; a.rel = 'noopener';
+  return a;
+};
+
+fetch('lista.json', { cache: 'no-store' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => {
+    document.title = d.titulo;
+    for (const id of ['titulo', 'mensagem', 'data'])
+      document.getElementById(id).textContent = d[id] || '';
+
+    const main = document.getElementById('lista');
+    main.textContent = '';
+    main.append(el('p', d.whatsapp
+      ? 'Depois de comprar, avise pelo botão do WhatsApp para ninguém repetir o presente.'
+      : 'Depois de comprar, avise a gente para ninguém repetir o presente.', 'aviso'));
+
+    const grupos = {};
+    d.itens.forEach(i => (grupos[i.categoria || 'Outros'] ||= []).push(i));
+
+    for (const [categoria, itens] of Object.entries(grupos)) {
+      const grade = el('div', '', 'grade');
+      itens.forEach(i => {
+        const resta = Math.max((i.quantidade ?? 1) - (i.comprados ?? 0), 0);
+        const card = el('article', '', 'item' + (resta ? '' : ' esgotado'));
+        card.append(el('h3', i.nome));
+        if (i.descricao) card.append(el('p', i.descricao));
+        if (i.preco) card.append(el('p', 'Preço aproximado: ' + i.preco));
+        card.append(el('p', resta ? 'Disponível: ' + resta : '✓ Já presenteado', 'selo'));
+        if (resta) {
+          const acoes = el('div', '', 'acoes');
+          if (/^https?:\/\//i.test(i.link || '')) acoes.append(botao('Ver na loja', i.link));
+          if (d.whatsapp) acoes.append(botao('Vou presentear',
+            'https://wa.me/' + d.whatsapp.replace(/\D/g, '') + '?text=' +
+            encodeURIComponent('Oi! Vou presentear vocês com: ' + i.nome), 'cheio'));
+          card.append(acoes);
+        }
+        grade.append(card);
+      });
+      main.append(el('h2', categoria), grade);
+    }
+  })
+  .catch(() => {
+    document.getElementById('lista').replaceChildren(
+      el('p', 'Não foi possível carregar a lista. Tente novamente em alguns minutos.', 'aviso'));
+  });
+</script>
+</body>
+</html>

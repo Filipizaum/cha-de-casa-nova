@@ -1,0 +1,13 @@
+{
+  "titulo": "Chá de Casa Nova",
+  "mensagem": "Que alegria ter você com a gente! Escolha um presente da lista para nos ajudar a montar o novo lar.",
+  "data": "",
+  "whatsapp": "",
+  "itens": [
+    { "nome": "Jogo de panelas", "categoria": "Cozinha", "descricao": "Antiaderente, qualquer cor", "preco": "", "link": "", "quantidade": 1, "comprados": 0 },
+    { "nome": "Jogo de copos", "categoria": "Cozinha", "descricao": "Conjunto com 6", "preco": "", "link": "", "quantidade": 2, "comprados": 0 },
+    { "nome": "Liquidificador", "categoria": "Eletrodomésticos", "descricao": "", "preco": "", "link": "", "quantidade": 1, "comprados": 0 },
+    { "nome": "Jogo de cama de casal", "categoria": "Quarto", "descricao": "Cores claras", "preco": "", "link": "", "quantidade": 2, "comprados": 0 },
+    { "nome": "Toalhas de banho", "categoria": "Banheiro", "descricao": "", "preco": "", "link": "", "quantidade": 4, "comprados": 0 }
+  ]
+}
