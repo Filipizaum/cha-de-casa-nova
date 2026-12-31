@@ -12,6 +12,7 @@ Abra `lista.json` no GitHub, clique no lápis, edite e faça o commit. O site at
 
 - **Novo item:** copie uma linha de item. Separe os itens com vírgula, sem vírgula depois do último.
 - **Alguém comprou:** aumente `comprados`. Quando chegar em `quantidade`, aparece "Já presenteado".
+- **Foto:** envie a imagem para a pasta `fotos/` e informe o caminho em `imagem`.
 - **WhatsApp:** preencha `whatsapp` com DDI e DDD, só números. Sem isso, o botão não aparece.
 - **Link da loja:** endereço completo, começando com `https://`.
 

@@ -9,6 +9,7 @@
     { "nome": "Liquidificador", "categoria": "Eletrodomésticos", "descricao": "", "preco": "", "link": "", "quantidade": 1, "comprados": 0 },
     { "nome": "Jogo de cama de casal", "categoria": "Quarto", "descricao": "Cores claras", "preco": "", "link": "", "quantidade": 2, "comprados": 0 },
     { "nome": "Toalhas de banho", "categoria": "Banheiro", "descricao": "", "preco": "", "link": "", "quantidade": 4, "comprados": 0 },
-    { "nome": "Cesto de roupas Flow 38L (Ou)", "categoria": "Lavanderia", "descricao": "27 x 37 x 50 cm. Disponível na Havan.", "preco": "R$ 119,99", "link": "", "quantidade": 1, "comprados": 0 }
+    { "nome": "Cesto de roupas Flow 38L (Ou)", "categoria": "Lavanderia", "descricao": "27 x 37 x 50 cm. Disponível na Havan.", "preco": "R$ 119,99", "link": "", "quantidade": 2, "comprados": 0, "imagem": "fotos/cesto-roupas.jpg" },
+    { "nome": "Porta-pães de bambu", "categoria": "Cozinha", "descricao": "40,5 x 27 x 17,5 cm. Disponível na Havan.", "preco": "R$ 89,99", "link": "", "quantidade": 1, "comprados": 0, "imagem": "fotos/porta-paes.jpg" }
   ]
 }
