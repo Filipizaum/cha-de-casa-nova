@@ -10,6 +10,7 @@
     {"nome": "Porta-pães de bambu", "categoria": "Cozinha", "descricao": "40,5 x 27 x 17,5 cm. Disponível na Havan.", "preco": "R$ 89,99", "link": "", "quantidade": 1, "comprados": 0, "imagem": "fotos/porta-paes.jpg"},
     {"nome": "Faqueiro Tramontina Búzios 36 peças", "categoria": "Cozinha", "descricao": "Aço inox, serviço para 6 pessoas. Disponível na Havan.", "preco": "R$ 159,99", "link": "", "quantidade": 2, "comprados": 0, "imagem": "fotos/faqueiro.jpg"},
     {"nome": "Escorredor retrátil multiuso", "categoria": "Cozinha", "descricao": "Disponível na Havan.", "preco": "", "link": "", "quantidade": 1, "comprados": 0, "imagem": "fotos/escorredor.jpg"},
-    {"nome": "Dispenser de detergente com porta-esponja Trium (Ou)", "categoria": "Cozinha", "descricao": "550 ml. Disponível na Havan.", "preco": "R$ 49,99", "link": "", "quantidade": 1, "comprados": 0, "imagem": "fotos/dispenser.jpg"}
+    {"nome": "Dispenser de detergente com porta-esponja Trium (Ou)", "categoria": "Cozinha", "descricao": "550 ml. Disponível na Havan.", "preco": "R$ 49,99", "link": "", "quantidade": 1, "comprados": 0, "imagem": "fotos/dispenser.jpg"},
+    {"nome": "Aspirador de pó e água Wap GTW 10", "categoria": "Eletrodomésticos", "descricao": "1400 W, filtro lavável. Disponível na Havan.", "preco": "R$ 449,90 à vista (ou 10x de R$ 44,99 sem juros)", "link": "", "quantidade": 1, "comprados": 0, "imagem": "fotos/aspirador.jpg"}
   ]
 }
