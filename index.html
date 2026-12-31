@@ -82,7 +82,7 @@ fetch('lista.json', { cache: 'no-store' })
           if (/^https?:\/\//i.test(i.link || '')) acoes.append(botao('Ver na loja', i.link));
           if (d.whatsapp) acoes.append(botao('Vou presentear',
             'https://wa.me/' + d.whatsapp.replace(/\D/g, '') + '?text=' +
-            encodeURIComponent('Oi! Vou presentear vocês com: ' + i.nome), 'cheio'));
+            encodeURIComponent('Olá. Eu gostaria de presentear o casal com o item ' + i.nome), 'cheio'));
           card.append(acoes);
         }
         grade.append(card);
